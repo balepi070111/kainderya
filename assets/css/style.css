@@ -1,0 +1,404 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #e60000;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.logo-img {
+  width: 100px; /* Adjust the size */
+  height: auto; /* Keep aspect ratio intact */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 30px;
+}
+
+.logo-box {
+    width: 40px;
+    height: 40px;
+    background: #ccc;
+}
+
+.logo-text {
+  font-size: 40px;  /* Make the text bigger */
+  font-weight: bold; /* Optional: Make the text bold */
+  margin-left: 20px; /* Move the text slightly to the right */
+  font-family: 'Times New Roman', Times, serif;
+  color: #f9b233;
+}
+
+.nav-links a {
+    margin: 0 8px;
+    padding: 6px 12px;
+    background: #f9b233;
+    color: #000;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.nav-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-actions input {
+    padding: 6px;
+    border-radius: 20px;
+    border: none;
+}
+
+.order-btn {
+    padding: 6px 14px;
+    background: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: #eee;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-placeholder {
+    width: 60%;
+    height: 400px;
+    background: #bbb;
+    border-radius: 10px;
+}
+
+/* BEST SELLER SECTION */
+.best-seller {
+    background: #f5f04a;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.best-seller h2 {
+    font-size: 32px;
+}
+
+.label {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px auto;
+    max-width: 900px;
+}
+
+.best-title {
+    font-size: 24px;
+    font-family: cursive;
+}
+
+.view-menu {
+    text-decoration: underline;
+    color: #0077cc;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: transparent;
+    text-align: center;
+    width: 200px;
+}
+
+.card-img {
+    background: #eee;
+    height: 150px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card button {
+    padding: 6px 12px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .nav-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-actions {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .nav-actions input {
+        width: 60%;
+    }
+
+    /* HERO */
+    .hero {
+        height: 220px;
+        padding: 20px;
+    }
+
+    .hero-placeholder {
+        width: 100%;
+        height: 160px;
+    }
+
+    /* BEST SELLER SECTION */
+    .best-seller {
+        padding: 30px 15px;
+    }
+
+    .best-seller h2 {
+        font-size: 26px;
+    }
+
+    /* SECTION HEADER */
+    .section-header {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .best-title {
+        font-size: 22px;
+    }
+
+    /* CARDS */
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 280px;
+    }
+
+    .card-img {
+        height: 180px;
+    }
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 480px) {
+
+    .nav-actions input {
+        width: 100%;
+    }
+
+    .order-btn {
+        width: 100%;
+    }
+
+    .best-seller h2 {
+        font-size: 22px;
+    }
+}
+
+/* =========================
+   NEWS SECTION
+   ========================= */
+
+.news-section {
+    background: #f5f04a;
+    padding: 30px 20px 60px;
+}
+
+.news-top {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.location-select {
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #aaa;
+}
+
+.news-divider {
+    height: 6px;
+    background: #e60000;
+    margin: 15px 0;
+}
+
+.news-title {
+    font-family: cursive;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.news-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.arrow {
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: #e60000;
+    cursor: pointer;
+}
+
+.news-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.news-card {
+    background: #eee;
+    width: 260px;
+    padding: 10px;
+    text-align: left;
+}
+
+.news-img {
+    background: #ccc;
+    height: 140px;
+    margin-bottom: 10px;
+}
+
+.news-card p {
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.news-card a {
+    font-size: 12px;
+    color: #0077cc;
+    text-decoration: underline;
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.footer {
+    background: #2b2b26;
+    color: #fff;
+    padding: 30px 20px;
+}
+
+.footer-content {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+}
+
+.footer h4 {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    display: block;
+    color: #fff;
+    font-size: 13px;
+    margin-bottom: 6px;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    font-size: 12px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom a {
+    margin-left: 15px;
+    color: #fff;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+   ========================= */
+
+@media (max-width: 768px) {
+
+    .news-wrapper {
+        flex-direction: column;
+    }
+
+    .arrow {
+        display: none;
+    }
+
+    .news-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .news-card {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .footer-content {
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-bottom a {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}

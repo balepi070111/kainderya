@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.menu-page {
+    display: flex;
+    background: #f5f04a;
+    min-height: 100vh;
+}
+
+/* =====================
+   SIDEBAR
+   ===================== */
+
+.menu-sidebar {
+    width: 120px;
+    background: #f5f04a;
+    padding: 10px;
+    border-right: 3px solid #e60000;
+}
+
+.home-icon {
+    font-size: 24px;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+.side-item {
+    background: #e60000;
+    color: #000;
+    text-align: center;
+    padding: 10px 5px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.side-item.active {
+    outline: 3px solid #000;
+}
+
+.side-img {
+    background: #ccc;
+    height: 50px;
+    margin-bottom: 6px;
+}
+
+.side-item span {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* =====================
+   CONTENT
+   ===================== */
+
+.menu-content {
+    flex: 1;
+    padding: 20px 30px;
+    overflow-y: auto;
+}
+
+.menu-title {
+    font-family: cursive;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    background: #eee;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu-img {
+    background: #ccc;
+    height: 140px;
+    margin-bottom: 10px;
+}
+
+.menu-card h4 {
+    font-size: 14px;
+}
+
+.menu-card p {
+    font-size: 12px;
+}
+
+.home-icon-img {
+  width: 50px;
+  height: 50px;  /* Make the height equal to width */
+  border-radius: 50%; /* This makes the image circular */
+}
+
+/* =====================
+   RESPONSIVE
+   ===================== */
+
+@media (max-width: 1024px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .menu-page {
+        flex-direction: column;
+    }
+
+    .menu-sidebar {
+        width: 100%;
+        display: flex;
+        overflow-x: auto;
+        border-right: none;
+        border-bottom: 3px solid #e60000;
+    }
+
+    .side-item {
+        min-width: 100px;
+        margin-right: 10px;
+    }
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
